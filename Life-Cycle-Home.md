@@ -1,0 +1,1 @@
+Please select the plant on the right side of the screen.
