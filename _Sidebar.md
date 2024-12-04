@@ -1,6 +1,6 @@
-[Home](https://github.com/christophedc0/Plants/wiki)
+# [Home](https://github.com/christophedc0/Plants/wiki)
 ***
-* [Alocasia](https://github.com/christophedc0/Plants/wiki/Alocasia)
+## [Alocasia](https://github.com/christophedc0/Plants/wiki/Alocasia)
   * [Rami Malek](https://github.com/christophedc0/Plants/wiki/Rami-Malek)
   * [TBD #2](https://github.com/christophedc0/Plants/wiki/TBD-%232)
   * [TBD #5](https://github.com/christophedc0/Plants/wiki/TBD-%235)
