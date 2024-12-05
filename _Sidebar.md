@@ -36,7 +36,7 @@
 ##### _[Cynthia](https://github.com/christophedc0/Plants/wiki/Cynthia)_
 
 ## [Philodendron](https://github.com/christophedc0/Plants/wiki/Philodendron)
-##### _[TBD #6](https://github.com/christophedc0/Plants/wiki/TBD-%236)_
+##### _[Cash, J.](https://github.com/christophedc0/Plants/wiki/Cash,-J.)_
 ##### _[TBD #7](https://github.com/christophedc0/Plants/wiki/TBD-%237)_
 
 ## [Pilea](https://github.com/christophedc0/Plants/wiki/Pilea)
