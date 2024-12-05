@@ -22,8 +22,8 @@
 ##### _[Hepburn, A.](https://github.com/christophedc0/Plants/wiki/Hepburn,-A.)_
 
 ## [Sansevieria](https://github.com/christophedc0/Plants/wiki/Sansevieria)
-##### _[Bill Murray](https://github.com/christophedc0/Plants/wiki/Bill-Murray)_
-##### _[Dan Akroyd](https://github.com/christophedc0/Plants/wiki/Dan-Akroyd)_
+##### _[Murray, B.](https://github.com/christophedc0/Plants/wiki/Murray,-B.)_
+##### _[Akroyd, D.](https://github.com/christophedc0/Plants/wiki/Dan-Akroyd)_
 
 ## [Strelitzia](https://github.com/christophedc0/Plants/wiki/Strelitzia)
 ##### _[Washington, D.](https://github.com/christophedc0/Plants/wiki/Washington,-D.)_
