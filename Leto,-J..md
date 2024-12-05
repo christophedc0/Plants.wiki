@@ -7,3 +7,8 @@
 | Surname | Name | Reason |
 | --- | --- | --- |
 | Leto | Jared | Intriguing and distinctive, much like the plant’s variegated foliage |
+
+### Mugshots
+| Date | Front | Top |
+| --- | --- | --- |
+| **00/00/0000** | <p align="center"><img src="" width="35%"></p> | <p align="center"><img src="" width="35%"> </p> |
