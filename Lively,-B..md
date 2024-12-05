@@ -7,3 +7,8 @@
 | Surname | Name | Reason |
 | --- | --- | --- |
 | Lively | Blake | Bright and vibrant, much like the beautiful pink splashes on the leaves |
+
+### Mugshots
+| Date | Front | Top |
+| --- | --- | --- |
+| **00/00/0000** | <p align="center"><img src="" width="35%"></p> | <p align="center"><img src="" width="35%"> </p> |
