@@ -18,12 +18,12 @@
 ##### _[Reeves, K.](https://github.com/christophedc0/Plants/wiki/Reeves,-K.)_
 
 ## [Monstera](https://github.com/christophedc0/Plants/wiki/Monstera)
-##### _[Jasmine](https://github.com/christophedc0/Plants/wiki/Jasmine)_
 ##### _[Hepburn, A.](https://github.com/christophedc0/Plants/wiki/Hepburn,-A.)_
+##### _[Jasmine](https://github.com/christophedc0/Plants/wiki/Jasmine)_
 
 ## [Sansevieria](https://github.com/christophedc0/Plants/wiki/Sansevieria)
-##### _[Murray, B.](https://github.com/christophedc0/Plants/wiki/Murray,-B.)_
 ##### _[Akroyd, D.](https://github.com/christophedc0/Plants/wiki/Akroyd,-D.)_
+##### _[Murray, B.](https://github.com/christophedc0/Plants/wiki/Murray,-B.)_
 
 ## [Strelitzia](https://github.com/christophedc0/Plants/wiki/Strelitzia)
 ##### _[Washington, D.](https://github.com/christophedc0/Plants/wiki/Washington,-D.)_
