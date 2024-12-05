@@ -7,3 +7,8 @@
 | Surname | Name | Reason |
 | --- | --- | --- |
 | Watson | Emma | Graceful and lovely, fitting for the elegant appearance of the plant |
+
+### Mugshots
+| Date | Front | Top |
+| --- | --- | --- |
+| **00/00/0000** | <p align="center"><img src="" width="35%"></p> | <p align="center"><img src="" width="35%"> </p> |
