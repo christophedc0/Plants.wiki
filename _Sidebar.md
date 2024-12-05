@@ -29,7 +29,7 @@
 ##### _[Washington, D.](https://github.com/christophedc0/Plants/wiki/Washington,-D.)_
 
 ## [Syngonium](https://github.com/christophedc0/Plants/wiki/Syngonium)
-##### _[TBD #3](https://github.com/christophedc0/Plants/wiki/TBD-%233)_
+##### _[Leto, J.](https://github.com/christophedc0/Plants/wiki/Leto,-J.)_
 ##### _[TBD #4](https://github.com/christophedc0/Plants/wiki/TBD-%234)_
 
 ## [Pachira](https://github.com/christophedc0/Plants/wiki/Pachira)
