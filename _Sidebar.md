@@ -40,4 +40,4 @@
 ##### _[Watson, E.](https://github.com/christophedc0/Plants/wiki/Watson,-E.)_
 
 ## [Pilea](https://github.com/christophedc0/Plants/wiki/Pilea)
-##### _[TBD #11](https://github.com/christophedc0/Plants/wiki/TBD-%2311)_
+##### _[Holland, T](https://github.com/christophedc0/Plants/wiki/Holland,-T)_
