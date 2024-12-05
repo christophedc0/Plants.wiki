@@ -33,7 +33,7 @@
 #### _[Lively, B.](https://github.com/christophedc0/Plants/wiki/Lively,-B.)_
 
 ## [Pachira](https://github.com/christophedc0/Plants/wiki/Pachira)
-#### _[Cynthia](https://github.com/christophedc0/Plants/wiki/Cynthia)_
+#### _[Stone, E.](https://github.com/christophedc0/Plants/wiki/Stone,-E.)_
 
 ## [Philodendron](https://github.com/christophedc0/Plants/wiki/Philodendron)
 #### _[Cash, J.](https://github.com/christophedc0/Plants/wiki/Cash,-J.)_
