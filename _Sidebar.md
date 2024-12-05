@@ -10,7 +10,7 @@
 ##### _[Hawn, G.](https://github.com/christophedc0/Plants/wiki/Hawn,-G.)_
 
 ## [Dracanea](https://github.com/christophedc0/Plants/wiki/Dracanea)
-##### _[John McClane](https://github.com/christophedc0/Plants/wiki/John-McClane)_
+##### _[McClane, J.](https://github.com/christophedc0/Plants/wiki/McClane,-J.)_
 
 ## [Euphorbia](https://github.com/christophedc0/Plants/wiki/Euphorbia)
 ##### _[Bullock](https://github.com/christophedc0/Plants/wiki/Bullock)_
