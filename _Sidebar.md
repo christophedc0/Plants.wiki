@@ -30,7 +30,7 @@
 
 ## [Syngonium](https://github.com/christophedc0/Plants/wiki/Syngonium)
 ##### _[Leto, J.](https://github.com/christophedc0/Plants/wiki/Leto,-J.)_
-##### _[TBD #4](https://github.com/christophedc0/Plants/wiki/TBD-%234)_
+##### _[Lively, B.](https://github.com/christophedc0/Plants/wiki/Lively,-B.)_
 
 ## [Pachira](https://github.com/christophedc0/Plants/wiki/Pachira)
 ##### _[Cynthia](https://github.com/christophedc0/Plants/wiki/Cynthia)_
