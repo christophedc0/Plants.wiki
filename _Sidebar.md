@@ -37,7 +37,7 @@
 
 ## [Philodendron](https://github.com/christophedc0/Plants/wiki/Philodendron)
 ##### _[Cash, J.](https://github.com/christophedc0/Plants/wiki/Cash,-J.)_
-##### _[TBD #7](https://github.com/christophedc0/Plants/wiki/TBD-%237)_
+##### _[Watson, E.](https://github.com/christophedc0/Plants/wiki/Watson,-E.)_
 
 ## [Pilea](https://github.com/christophedc0/Plants/wiki/Pilea)
 ##### _[TBD #11](https://github.com/christophedc0/Plants/wiki/TBD-%2311)_
