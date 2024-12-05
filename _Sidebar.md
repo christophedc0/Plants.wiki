@@ -7,7 +7,7 @@
 ##### _[TBD #8](https://github.com/christophedc0/Plants/wiki/TBD-%238)_
 
 ## [Cactus](https://github.com/christophedc0/Plants/wiki/Cactus)
-##### _[TBD #10](https://github.com/christophedc0/Plants/wiki/TBD-%2310)_
+##### _[Spike Spiegel](https://github.com/christophedc0/Plants/wiki/Spike-Spiegel)_
 
 ## [Dracanea](https://github.com/christophedc0/Plants/wiki/Dracanea)
 ##### _[John McClane](https://github.com/christophedc0/Plants/wiki/John-McClane)_
