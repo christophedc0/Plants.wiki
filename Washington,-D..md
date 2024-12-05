@@ -6,4 +6,9 @@
 ## Identity
 | Surname | Name | Reason |
 | --- | --- | --- |
-| Washington | Denzel | Strong and commanding, just like the impressive Bird of Paradise. |
+| Washington | Denzel | Strong and commanding, just like the impressive Bird of Paradise |
+
+### Mugshots
+| Date | Front | Top |
+| --- | --- | --- |
+| **00/00/0000** | <p align="center"><img src="" width="35%"></p> | <p align="center"><img src="" width="35%"> </p> |
