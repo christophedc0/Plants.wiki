@@ -1,10 +1,10 @@
 # [Home](https://github.com/christophedc0/Plants/wiki)
 
 ## [Alocasia](https://github.com/christophedc0/Plants/wiki/Alocasia)
-##### _[Rami Malek](https://github.com/christophedc0/Plants/wiki/Rami-Malek)_
 ##### _[Gadot, G.](https://github.com/christophedc0/Plants/wiki/Gadot,-G.)_
-##### _[Thurman, U.](https://github.com/christophedc0/Plants/wiki/Thurman,-U.)_
+##### _[Malek, R.](https://github.com/christophedc0/Plants/wiki/Malek,-R.)_
 ##### _[Robbie, M.](https://github.com/christophedc0/Plants/wiki/Robbie,-M.)_
+##### _[Thurman, U.](https://github.com/christophedc0/Plants/wiki/Thurman,-U.)_
 
 ## [Cactus](https://github.com/christophedc0/Plants/wiki/Cactus)
 ##### _[Hawn, G.](https://github.com/christophedc0/Plants/wiki/Hawn,-G.)_
