@@ -13,7 +13,7 @@
 ##### _[McClane, J.](https://github.com/christophedc0/Plants/wiki/McClane,-J.)_
 
 ## [Euphorbia](https://github.com/christophedc0/Plants/wiki/Euphorbia)
-##### _[Bullock](https://github.com/christophedc0/Plants/wiki/Bullock)_
+##### _[Bullock, S.](https://github.com/christophedc0/Plants/wiki/Bullock,-S.)_
 ##### _[Hopper](https://github.com/christophedc0/Plants/wiki/Hopper)_
 ##### _[Reeves](https://github.com/christophedc0/Plants/wiki/Reeves)_
 
