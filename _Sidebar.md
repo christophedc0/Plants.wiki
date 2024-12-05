@@ -2,7 +2,7 @@
 
 ## [Alocasia](https://github.com/christophedc0/Plants/wiki/Alocasia)
 ##### _[Rami Malek](https://github.com/christophedc0/Plants/wiki/Rami-Malek)_
-##### _[TBD #2](https://github.com/christophedc0/Plants/wiki/TBD-%232)_
+##### _[Gadot, G.](https://github.com/christophedc0/Plants/wiki/Gadot,-G.)_
 ##### _[TBD #5](https://github.com/christophedc0/Plants/wiki/TBD-%235)_
 ##### _[TBD #8](https://github.com/christophedc0/Plants/wiki/TBD-%238)_
 
