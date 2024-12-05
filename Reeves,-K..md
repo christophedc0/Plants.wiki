@@ -7,3 +7,8 @@
 | Surname | Name | Reason |
 | --- | --- | --- |
 | Reeves | Keanu | Cool, calm, and collected persona that is iconic, just like the striking appearance of the plant |
+
+### Mugshots
+| Date | Front | Top |
+| --- | --- | --- |
+| **00/00/0000** | <p align="center"><img src="" width="35%"></p> | <p align="center"><img src="" width="35%"> </p> |
