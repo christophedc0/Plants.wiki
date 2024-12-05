@@ -15,7 +15,7 @@
 ## [Euphorbia](https://github.com/christophedc0/Plants/wiki/Euphorbia)
 ##### _[Bullock, S.](https://github.com/christophedc0/Plants/wiki/Bullock,-S.)_
 ##### _[Hopper, D.](https://github.com/christophedc0/Plants/wiki/Hopper,-D.)_
-##### _[Reeves](https://github.com/christophedc0/Plants/wiki/Reeves)_
+##### _[Reeves, K.](https://github.com/christophedc0/Plants/wiki/Reeves,-K.)_
 
 ## [Monstera](https://github.com/christophedc0/Plants/wiki/Monstera)
 ##### _[Jasmine](https://github.com/christophedc0/Plants/wiki/Jasmine)_
