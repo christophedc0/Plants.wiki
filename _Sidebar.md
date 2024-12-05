@@ -41,3 +41,7 @@
 
 ## [Pilea](https://github.com/christophedc0/Plants/wiki/Pilea)
 ##### _[Holland, T](https://github.com/christophedc0/Plants/wiki/Holland,-T)_
+
+#
+#
+###### _[Template](https://github.com/christophedc0/Plants/wiki/Template)_
