@@ -26,7 +26,7 @@
 ##### _[Dan Akroyd](https://github.com/christophedc0/Plants/wiki/Dan-Akroyd)_
 
 ## [Strelitzia](https://github.com/christophedc0/Plants/wiki/Strelitzia)
-##### _[TBD #9](https://github.com/christophedc0/Plants/wiki/TBD-%239)_
+##### _[Washington, D.](https://github.com/christophedc0/Plants/wiki/Washington,-D.)_
 
 ## [Syngonium](https://github.com/christophedc0/Plants/wiki/Syngonium)
 ##### _[TBD #3](https://github.com/christophedc0/Plants/wiki/TBD-%233)_
