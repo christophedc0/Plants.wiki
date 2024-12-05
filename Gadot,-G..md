@@ -7,3 +7,8 @@
 | Surname | Name | Reason |
 | --- | --- | --- |
 | Gadot | Gal | Elegant and powerful, reflecting the plant’s dramatic appearance |
+
+### Mugshots
+| Date | Front | Top |
+| --- | --- | --- |
+| **00/00/0000** | <p align="center"><img src="" width="35%"></p> | <p align="center"><img src="" width="35%"> </p> |
