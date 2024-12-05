@@ -19,7 +19,7 @@
 
 ## [Monstera](https://github.com/christophedc0/Plants/wiki/Monstera)
 ##### _[Jasmine](https://github.com/christophedc0/Plants/wiki/Jasmine)_
-##### _[TBD #1](https://github.com/christophedc0/Plants/wiki/TBD-%231)_
+##### _[Hepburn, A.](https://github.com/christophedc0/Plants/wiki/Hepburn)_
 
 ## [Sansevieria](https://github.com/christophedc0/Plants/wiki/Sansevieria)
 ##### _[Bill Murray](https://github.com/christophedc0/Plants/wiki/Bill-Murray)_
