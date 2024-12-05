@@ -14,7 +14,7 @@
 
 ## [Euphorbia](https://github.com/christophedc0/Plants/wiki/Euphorbia)
 ##### _[Bullock, S.](https://github.com/christophedc0/Plants/wiki/Bullock,-S.)_
-##### _[Hopper](https://github.com/christophedc0/Plants/wiki/Hopper)_
+##### _[Hopper, D.](https://github.com/christophedc0/Plants/wiki/Hopper,-D.)_
 ##### _[Reeves](https://github.com/christophedc0/Plants/wiki/Reeves)_
 
 ## [Monstera](https://github.com/christophedc0/Plants/wiki/Monstera)
