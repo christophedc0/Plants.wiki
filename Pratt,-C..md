@@ -1,0 +1,14 @@
+# Main
+| Name | Family | Scientific name | Born | Update | Status | Semihydro conversion | Remarks |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pratt, C. | Araceae | Philodendron Radiatum (?) | 04/12/2024 | 07/12/2024 | 🌱💧🪴 | 07/12/2024 | Converted to Flora Base Pro |
+
+## Identity
+| Surname | Name | Reason |
+| --- | --- | --- |
+| Pratt | Chris | Lively and engaging, just like the plant’s vibrant nature |
+
+### Mugshots
+| Date | Front | Top |
+| --- | --- | --- |
+| **07/12/2024** | <p align="center"><img src="https://github.com/christophedc0/Plants/blob/main/Pictures/Wiki/Mugshots/Pratt%20Chris/IMG_0225.jpeg" width="75%"></p> | <p align="center"><img src="https://github.com/christophedc0/Plants/blob/main/Pictures/Wiki/Mugshots/Pratt%20Chris/IMG_0226.jpeg" width="75%"> </p> |
