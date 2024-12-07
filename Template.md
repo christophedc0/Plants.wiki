@@ -1,6 +1,6 @@
 # Main
-| Name | Family | Scientific name | Born | Update | Status | Semihydro conversion | Remarks |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Family | Scientific name | Born | Update | Semihydro conversion | Remarks |
+| --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |
 
 ## Identity
