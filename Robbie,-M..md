@@ -1,7 +1,7 @@
 # Main
-| Name | Family | Scientific name | Born | Update | Status | Semihydro conversion | Remarks |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Robbie, M. | Araceae | Alocasia Frydek Variegata (B-grade) | 04/12/2024 | 07/12/2024 | 🌱🪴 | 07/12/2024 | Converted to PON |
+| Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
+| --- | --- | --- | --- | --- | --- | --- |
+| Robbie, M. | Araceae | Alocasia Frydek Variegata (B-grade) | 04/12/2024 | 🌱🪴 | 07/12/2024 | Converted to PON |
 
 ## Identity
 | Surname | Name | Reason |
