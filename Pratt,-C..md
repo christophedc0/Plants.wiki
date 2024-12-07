@@ -11,4 +11,4 @@
 ### Mugshots
 | Date | Front | Top |
 | --- | --- | --- |
-| **07/12/2024** | <p align="center"><img src="https://github.com/christophedc0/Plants/blob/main/Pictures/Wiki/Mugshots/Pratt%20Chris/IMG_0225.jpeg" width="75%"></p> | <p align="center"><img src="https://github.com/christophedc0/Plants/blob/main/Pictures/Wiki/Mugshots/Pratt%20Chris/IMG_0226.jpeg" width="75%"> </p> |
+| **07/12/2024** | <p align="center"><img src="https://github.com/christophedc0/Plants/blob/main/Pictures/Wiki/Mugshots/Pratt%20Chris/IMG_0215.jpeg" width="75%"></p> | <p align="center"><img src="https://github.com/christophedc0/Plants/blob/main/Pictures/Wiki/Mugshots/Pratt%20Chris/IMG_0216.jpeg" width="75%"> </p> |
