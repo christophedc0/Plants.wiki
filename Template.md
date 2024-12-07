@@ -1,5 +1,5 @@
 # Main
-| Name | Family | Scientific name | Born | Update | Semihydro conversion | Remarks |
+| Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |
 
