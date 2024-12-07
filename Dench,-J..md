@@ -1,7 +1,7 @@
 # Main
-| Name | Family | Scientific name | Born | Update | Status | Semihydro conversion | Remarks |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Dench, J. | Araceae | Anthurium Villenaorum (?) | 04/12/2024 | 07/12/2024 | 🌱💧🪴 | 07/12/2024 | Converted to Flora Base Pro |
+| Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dench, J. | Araceae | Anthurium Villenaorum (?) | 04/12/2024 | 🌱💧🪴 | 07/12/2024 | Converted to Flora Base Pro |
 
 ## Identity
 | Surname | Name | Reason |
