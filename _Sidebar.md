@@ -39,6 +39,7 @@
 #### _[Cash, J.](https://github.com/christophedc0/Plants/wiki/Cash,-J.)_
 #### _[Clooney, G.](https://github.com/christophedc0/Plants/wiki/Clooney,-G.)_
 #### _[Cruise, T.](https://github.com/christophedc0/Plants/wiki/Cruise,-T.)_
+#### _[Dench, J.](https://github.com/christophedc0/Plants/wiki/Dench,-J.)_
 #### _[Kidman, N.](https://github.com/christophedc0/Plants/wiki/Kidman,-N.)_
 #### _[Watson, E.](https://github.com/christophedc0/Plants/wiki/Watson,-E.)_
 
