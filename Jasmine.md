@@ -1,7 +1,7 @@
 # Main
-| Name | Family | Scientific name | Born | Update | Status | Semihydro conversion | Remarks |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| _~Private~_, J. | Araceae | Monstera Deliciosa Albo Variegata (Highly variegated) | 14/11/2024 |  | 🪴 |  |  |
+| Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
+| --- | --- | --- | --- | --- | --- | --- |
+| _~Private~_, J. | Araceae | Monstera Deliciosa Albo Variegata (Highly variegated) | 14/11/2024 | 🪴 |  |  |
 
 ## Identity
 | Surname | Name | Reason |
