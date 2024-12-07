@@ -1,7 +1,7 @@
 # Main
-| Name | Family | Scientific name | Born | Update | Status | Semihydro conversion | Remarks |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Thurman, U. | Araceae | Alocasia Frydek Variegata (B-grade) | 29/11/2024 |  | 🌱🪴 | 07/12/2024 | Converted to Flora Base Pro |
+| Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
+| --- | --- | --- | --- | --- | --- | --- |
+| Thurman, U. | Araceae | Alocasia Frydek Variegata (B-grade) | 29/11/2024 | 🌱🪴 | 07/12/2024 | Converted to Flora Base Pro |
 
 ## Identity
 | Surname | Name | Reason |
