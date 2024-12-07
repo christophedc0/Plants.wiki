@@ -1,7 +1,7 @@
 # Main
-| Name | Family | Scientific name | Born | Update | Status | Semihydro conversion | Remarks |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Hawn, G. | Cactaceae | Echinocactus grusonil (Golden Barrel) | 22/11/2024 | 30/11/2024 | 🌱💧🌵 | 30/11/2024 | Put in Flora Base Pro |
+| Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hawn, G. | Cactaceae | Echinocactus grusonil (Golden Barrel) | 22/11/2024 | 🌱💧🌵 | 30/11/2024 | Put in Flora Base Pro |
 
 ## Identity
 
