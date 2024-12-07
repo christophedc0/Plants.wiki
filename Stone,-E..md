@@ -1,7 +1,7 @@
 # Main
-| Name | Family | Scientific name | Born | Update | Status | Semihydro conversion | Remarks |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Stone, E. | Malvaceae | Pachira Aquatica (Money Tree) | 18/11/2024 | 02/12/2024 | 💧🪴 | 02/12/2024 | Put in PON |
+| Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
+| --- | --- | --- | --- | --- | --- | --- |
+| Stone, E. | Malvaceae | Pachira Aquatica (Money Tree) | 18/11/2024 | 💧🪴 | 02/12/2024 | Put in PON |
 
 ## Identity
 | Surname | Name | Reason |
