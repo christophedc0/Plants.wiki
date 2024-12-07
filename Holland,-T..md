@@ -12,4 +12,4 @@
 ### Mugshots
 | Date | Front | Top |
 | --- | --- | --- |
-| **00/00/0000** | <p align="center"><img src="" width="35%"></p> | <p align="center"><img src="" width="35%"> </p> |
+| **07/12/2024** | <p align="center"><img src="https://raw.githubusercontent.com/christophedc0/Plants/main/Pictures/Wiki/Mugshots/Holland%20Tom/IMG_0231.jpeg" width="75%"></p> | <p align="center"><img src="https://raw.githubusercontent.com/christophedc0/Plants/main/Pictures/Wiki/Mugshots/Holland%20Tom/IMG_0232.jpeg" width="75%"> </p> |
