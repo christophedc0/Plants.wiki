@@ -1,7 +1,7 @@
 # Main
-| Name | Family | Scientific name | Born | Update | Status | Semihydro conversion | Remarks |
+| Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Gadot, G. | Araceae | Alocasia Polly | 22/11/2024 | 30/11/2024 | 🌱💧🪴 | 30/11/2024 | Put in Flora Base Pro |
+| Gadot, G. | Araceae | Alocasia Polly | 22/11/2024 | 🌱💧🪴 | 30/11/2024 | Put in Flora Base Pro |
 
 ## Identity
 | Surname | Name | Reason |
