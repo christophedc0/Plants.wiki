@@ -14,7 +14,7 @@
 #### _[Hawn, G. 🌱💧](https://github.com/christophedc0/Plants/wiki/Hawn,-G.)_
 
 ## [Dracanea 🪴](https://github.com/christophedc0/Plants/wiki/Dracanea)
-#### _[McClane, J.](https://github.com/christophedc0/Plants/wiki/McClane,-J.)_
+#### _[McClane, J. 🪴](https://github.com/christophedc0/Plants/wiki/McClane,-J.)_
 
 ## [Euphorbia 🪴](https://github.com/christophedc0/Plants/wiki/Euphorbia)
 #### _[Bullock, S. 🌱💧](https://github.com/christophedc0/Plants/wiki/Bullock,-S.)_
@@ -23,11 +23,11 @@
 
 ## [Monstera 🪴](https://github.com/christophedc0/Plants/wiki/Monstera)
 #### _[Hepburn, A. 🌱💧](https://github.com/christophedc0/Plants/wiki/Hepburn,-A.)_
-#### _[Jasmine](https://github.com/christophedc0/Plants/wiki/Jasmine)_
+#### _[Jasmine 🪴](https://github.com/christophedc0/Plants/wiki/Jasmine)_
 
 ## [Sansevieria 🪴](https://github.com/christophedc0/Plants/wiki/Sansevieria)
-#### _[Akroyd, D.](https://github.com/christophedc0/Plants/wiki/Akroyd,-D.)_
-#### _[Murray, B.](https://github.com/christophedc0/Plants/wiki/Murray,-B.)_
+#### _[Akroyd, D. 🪴](https://github.com/christophedc0/Plants/wiki/Akroyd,-D.)_
+#### _[Murray, B. 🪴](https://github.com/christophedc0/Plants/wiki/Murray,-B.)_
 
 ## [Strelitzia 🪴](https://github.com/christophedc0/Plants/wiki/Strelitzia)
 #### _[Washington, D. 🌱💧](https://github.com/christophedc0/Plants/wiki/Washington,-D.)_
@@ -52,4 +52,4 @@
 
 #
 #
-###### _[Template](https://github.com/christophedc0/Plants/wiki/Template)_
+###### _[Template ™️](https://github.com/christophedc0/Plants/wiki/Template)_ 
