@@ -37,7 +37,9 @@
 
 ## [Philodendron](https://github.com/christophedc0/Plants/wiki/Philodendron)
 #### _[Cash, J.](https://github.com/christophedc0/Plants/wiki/Cash,-J.)_
+#### _[Clooney, G.](https://github.com/christophedc0/Plants/wiki/Clooney,-G.)_
 #### _[Cruise, T.](https://github.com/christophedc0/Plants/wiki/Cruise,-T.)_
+#### _[Kidman, N.](https://github.com/christophedc0/Plants/wiki/Kidman,-N.)_
 #### _[Watson, E.](https://github.com/christophedc0/Plants/wiki/Watson,-E.)_
 
 ## [Pilea](https://github.com/christophedc0/Plants/wiki/Pilea)
