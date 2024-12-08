@@ -2,7 +2,7 @@
 
 ## [Alocasia 🪴](https://github.com/christophedc0/Plants/wiki/Alocasia)
 #### _[Gadot, G. 🌱💧](https://github.com/christophedc0/Plants/wiki/Gadot,-G.)_
-#### _[Malek, R.](https://github.com/christophedc0/Plants/wiki/Malek,-R.)_
+#### _[Malek, R. 🪴](https://github.com/christophedc0/Plants/wiki/Malek,-R.)_
 #### _[Robbie, M. 🌱💧](https://github.com/christophedc0/Plants/wiki/Robbie,-M.)_
 #### _[Thurman, U. 🌱💧](https://github.com/christophedc0/Plants/wiki/Thurman,-U.)_
 
