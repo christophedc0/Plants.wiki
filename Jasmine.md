@@ -1,7 +1,7 @@
 # Main
 | Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
 | --- | --- | --- | --- | --- | --- | --- |
-| _~Private~_, J. | Araceae | Monstera Deliciosa Albo Variegata (Highly variegated) | 14/11/2024 | 🪴 |  |  |
+| _~Private~_, J. | Araceae | Monstera Deliciosa Albo Variegata (Highly variegated) | 14/11/2024 | 💧🪴 | 08/12/2024 | Split into Laika and converted to PON |
 
 ## Identity
 | Surname | Name | Reason |
