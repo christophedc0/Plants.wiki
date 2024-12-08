@@ -23,7 +23,8 @@
 
 ## [Monstera 🪴](https://github.com/christophedc0/Plants/wiki/Monstera)
 #### _[Hepburn, A. 🌱💧](https://github.com/christophedc0/Plants/wiki/Hepburn,-A.)_
-#### _[Jasmine 🪴](https://github.com/christophedc0/Plants/wiki/Jasmine)_
+#### _[Jasmine 💧🪴](https://github.com/christophedc0/Plants/wiki/Jasmine)_
+#### _[Laika 💧🪴](https://github.com/christophedc0/Plants/wiki/Laika)_
 
 ## [Sansevieria 🪴](https://github.com/christophedc0/Plants/wiki/Sansevieria)
 #### _[Akroyd, D. 🪴](https://github.com/christophedc0/Plants/wiki/Akroyd,-D.)_
