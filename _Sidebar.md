@@ -6,7 +6,7 @@
 #### _[Robbie, M. 🌱💧](https://github.com/christophedc0/Plants/wiki/Robbie,-M.)_
 #### _[Thurman, U. 🌱💧](https://github.com/christophedc0/Plants/wiki/Thurman,-U.)_
 
-## [Anthurium 🪴](https://github.com/christophedc0/Plants/wiki/Anthuriums)
+## [Anthurium 🪴](https://github.com/christophedc0/Plants/wiki/Anthurium)
 #### _[Aniston, J. 🆕🌱💧](https://github.com/christophedc0/Plants/wiki/Aniston,-J.)_
 #### _[Dench, J. 🆕 🌱💧](https://github.com/christophedc0/Plants/wiki/Dench,-J.)_
 #### _[Kidman, N. 🆕 🌱💧](https://github.com/christophedc0/Plants/wiki/Kidman,-N.)_
