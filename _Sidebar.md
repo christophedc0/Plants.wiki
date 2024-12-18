@@ -1,11 +1,11 @@
 # [Home](https://github.com/christophedc0/Plants/wiki)
 
 ## [Alocasia 🪴](https://github.com/christophedc0/Plants/wiki/Alocasia)
-#### _[Cruz, P. 🆕💧🪴](https://github.com/christophedc0/Plants/wiki/Cruz,-P.)_
-#### _[Gadot, G. 🌱💧](https://github.com/christophedc0/Plants/wiki/Gadot,-G.)_
-#### _[~Malek, R.~ 💀](https://github.com/christophedc0/Plants/wiki/Malek,-R.)_
-#### _[Robbie, M. 🌱💧](https://github.com/christophedc0/Plants/wiki/Robbie,-M.)_
-#### _[Thurman, U. 🌱💧](https://github.com/christophedc0/Plants/wiki/Thurman,-U.)_
+#### _[Cruz, P. 🆕💧🪴 (Amazonica Polly)](https://github.com/christophedc0/Plants/wiki/Cruz,-P.)_
+#### _[Gadot, G. 🌱💧 (Polly)](https://github.com/christophedc0/Plants/wiki/Gadot,-G.)_
+#### _[~Malek, R.~ 💀 (Zebrina)](https://github.com/christophedc0/Plants/wiki/Malek,-R.)_
+#### _[Robbie, M. 🌱💧 (Variegated Frydek)](https://github.com/christophedc0/Plants/wiki/Robbie,-M.)_
+#### _[Thurman, U. 🌱💧 (Variegated Frydek)](https://github.com/christophedc0/Plants/wiki/Thurman,-U.)_
 
 ## [Anthurium 🪴](https://github.com/christophedc0/Plants/wiki/Anthurium)
 #### _[Aniston, J. 🆕🌱💧](https://github.com/christophedc0/Plants/wiki/Aniston,-J.)_
