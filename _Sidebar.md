@@ -1,7 +1,6 @@
 # [Home](https://github.com/christophedc0/Plants/wiki)
 
 ## [Alocasia 🪴](https://github.com/christophedc0/Plants/wiki/Alocasia)
-
 #### _[Cruz, P. 🆕💧🪴](https://github.com/christophedc0/Plants/wiki/Cruz,-P.)_
 #### _[Gadot, G. 🌱💧](https://github.com/christophedc0/Plants/wiki/Gadot,-G.)_
 #### _[~Malek, R.~ 💀](https://github.com/christophedc0/Plants/wiki/Malek,-R.)_
