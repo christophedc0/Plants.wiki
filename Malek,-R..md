@@ -1,7 +1,7 @@
 # Main
 | Name | Family | Scientific name | Born | Status | Semihydro conversion | Remarks |
 | --- | --- | --- | --- | --- | --- | --- |
-| Malek, R. | Araceae | Alocasia Zebrina | 10/07/2024 | 🪴 |  |  |
+| Malek, R. | Araceae | Alocasia Zebrina | 10/07/2024 | 💀 |  |  |
 
 ## Identity
 | Surname | Name | Reason |
