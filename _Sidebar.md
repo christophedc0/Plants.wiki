@@ -16,7 +16,7 @@
 #### _[🌱💧 Hawn, G.](https://github.com/christophedc0/Plants/wiki/Hawn,-G.)_
 
 ## [🪴 Dracanea](https://github.com/christophedc0/Plants/wiki/Dracanea)
-#### _[🪴 McClane, J.](https://github.com/christophedc0/Plants/wiki/McClane,-J.)_
+#### _[💀 McClane, J.](https://github.com/christophedc0/Plants/wiki/McClane,-J.)_
 
 ## [Euphorbia](https://github.com/christophedc0/Plants/wiki/Euphorbia)
 #### _[🌱💧 Bullock, S.](https://github.com/christophedc0/Plants/wiki/Bullock,-S.)_
